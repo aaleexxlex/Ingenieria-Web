@@ -1,0 +1,193 @@
+/* Estilo para el contenedor principal */
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  width: 100vw;
+  padding: 20px;
+}
+
+/* Estilo del header */
+#cabecera {
+  display: flex;
+  align-items: center;
+  /* Alineamos el contenido verticalmente */
+  justify-content: center;
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  /* Menos padding para hacerla menos larga */
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.logo {
+  max-width: 50px;
+  margin-right: 10px;
+  /* Ajusta el margen para separar el logo del mensaje */
+}
+
+.mensaje {
+  font-size: 24px;
+  font-weight: bold;
+  color: #00c5ff;
+  /* Ajuste del color para que coincida */
+}
+
+/* Contenedor del catálogo */
+#catalogo {
+  display: flex;
+  justify-content: center; /* Centrar horizontalmente */
+  align-items: center; /* Centrar verticalmente */
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+/* Estilo para el formulario de búsqueda */
+form {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  width: 100%;
+  max-width: 600px; /* Ajusta el ancho del formulario */
+  padding: 10px;
+  border: 1px solid #007bff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#filtro {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#selector {
+  width: 200px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#boton {
+  background-color: #333;
+  color: white; /* Color del texto en blanco para que sea visible sobre el fondo negro */
+  border: none; /* Elimina el borde si no lo deseas */
+  padding: 10px 20px; /* Añade algo de espacio dentro del botón */
+  border-radius: 5px; /* Bordes redondeados, opcional */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+}
+
+#boton:hover {
+  background-color: #333; /* Cambia ligeramente el color al pasar el cursor */
+}
+
+#volver {
+  background-color: #333;
+  color: white; /* Color del texto en blanco para que sea visible sobre el fondo negro */
+  border: none; /* Elimina el borde si no lo deseas */
+  padding: 10px 20px; /* Añade algo de espacio dentro del botón */
+  border-radius: 5px; /* Bordes redondeados, opcional */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+}
+
+#volver:hover {
+  background-color: #333; /* Cambia ligeramente el color al pasar el cursor */
+}
+
+#buscador {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#buscador:hover {
+  background-color: #0056b3;
+}
+
+/* Estilo para la cuadrícula de productos */
+#productosresultados {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+  /* Alinea los productos al inicio de la fila */
+  width: 100%;
+  max-width: 1200px;
+  /* Limita el ancho máximo de la cuadrícula */
+  margin: 0 auto;
+  padding: 10px;
+  /* Añade un poco de espacio alrededor */
+}
+
+.product-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 200px;
+  /* Asegura que las tarjetas tengan un ancho adecuado */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  text-align: center;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.product-card .Card-Body {
+  padding: 10px;
+}
+
+.product-card .Card-Title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.product-card .Card-Text {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.product-card button {
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 80%;
+  margin-bottom: 10px;
+}
+
+.product-card button:hover {
+  background-color: #0056b3;
+}
+
+/* Encabezados de búsqueda y filtros */
+form>label {
+  font-weight: bold;
+  margin-right: 10px;
+}
